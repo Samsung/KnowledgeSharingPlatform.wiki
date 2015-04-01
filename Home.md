@@ -1,4 +1,4 @@
-Welcome to the KnowledgeSharingPlatform wiki!
+//Welcome to the KnowledgeSharingPlatform wiki!//
 
 === Here for the first time?
 * Watch [[tis screencast|screencast]] to understand what's possible with K#
