@@ -1,8 +1,8 @@
-//Welcome to the KnowledgeSharingPlatform wiki!//
+# Welcome to the KnowledgeSharingPlatform wiki!
 
 === A conceptual architecture of Knowledge Sharing Platform
 
-![platform](http://ksharp.net/overview/images/platform.png)
+![platform](http://ksharp.net/overview/images/platform.png?raw=true)
 
 === Here for the first time?
 * Watch [[this screencast|screencast]] to understand what's possible with K#
