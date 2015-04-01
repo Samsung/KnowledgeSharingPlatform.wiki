@@ -5,7 +5,9 @@
 {{http://4.bp.blogspot.com/-idrmt-8HlkA/UXl8bpjtK4I/AAAAAAAAnhU/BC97gcYrpGI/s1600/inverse-functional.jpg|sameAs}}
 
 //Bob Smith hasId 123-45-6789//
+
 //Robert Smythe hasId 123-45-6789//
+
 //Bob Smith owl:sameAs Robert Smythe//
 
 The standard method of stating the set of same entities uses the owl:sameAs property, which is to describe the homogeneous instances that refers to the same object in the real world. To do this, all individual instances of given data sources should be identified and be linked between these sources. The problem of discovering same entities in various data sources has been heavily researched under various terms: entity reconciliation, entity resolution, entity consolidation, or instance matching, etc.  
