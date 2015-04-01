@@ -1,0 +1,15 @@
+//A basic concept of entity consolidation// 
+
+[[http://en.wikipedia.org/wiki/Linked_data|Linked Data]] creates a unified view of entities by connecting information from different data sources. Entity consolidation as data integration at the instance level has been attracted interests in the Semantic Web and Linked Data communities. Entity consolidation refers to its process of identifying same entities across heterogeneous data sources. For example, //Bob Smith// and //Robert Smythe// have the same ID "123-45-6789" in spite of different spellings, hence, we can define identical relations of both instances.
+
+{{http://4.bp.blogspot.com/-idrmt-8HlkA/UXl8bpjtK4I/AAAAAAAAnhU/BC97gcYrpGI/s1600/inverse-functional.jpg|sameAs}}
+
+//Bob Smith hasId 123-45-6789//
+//Robert Smythe hasId 123-45-6789//
+//Bob Smith owl:sameAs Robert Smythe//
+
+The standard method of stating the set of same entities uses the owl:sameAs property, which is to describe the homogeneous instances that refers to the same object in the real world. To do this, all individual instances of given data sources should be identified and be linked between these sources. The problem of discovering same entities in various data sources has been heavily researched under various terms: entity reconciliation, entity resolution, entity consolidation, or instance matching, etc.  
+
+A problem can be simplified that different identifiers are used for equal entities scattered across different datasets on Web of data. Since redundancy increases noisy or unnecessary information across distributed Web of data, identifying the same thing can be an advantage that multiple descriptions of the same thing can mutually complete and complement among them.
+
+   
