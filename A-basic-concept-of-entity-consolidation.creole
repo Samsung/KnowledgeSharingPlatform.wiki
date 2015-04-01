@@ -1,6 +1,6 @@
 //About entity consolidation// 
 
-[[http://en.wikipedia.org/wiki/Linked_data|Linked Data]] creates a unified view of entities by connecting information from different data sources. Entity consolidation as data integration at the instance level has been attracted interests in the Semantic Web and Linked Data communities. Entity consolidation refers to its process of identifying same entities across heterogeneous data sources. For example, //Bob Smith// and //Robert Smythe// have the same ID "123-45-6789" in spite of different spellings, hence, we can define identical relations of both instances.
+[Linked Data](http://en.wikipedia.org/wiki/Linked_data) creates a unified view of entities by connecting information from different data sources. Entity consolidation as data integration at the instance level has been attracted interests in the Semantic Web and Linked Data communities. Entity consolidation refers to its process of identifying same entities across heterogeneous data sources. For example, //Bob Smith// and //Robert Smythe// have the same ID "123-45-6789" in spite of different spellings, hence, we can define identical relations of both instances.
 
 {{http://4.bp.blogspot.com/-idrmt-8HlkA/UXl8bpjtK4I/AAAAAAAAnhU/BC97gcYrpGI/s1600/inverse-functional.jpg|sameAs}}
 
