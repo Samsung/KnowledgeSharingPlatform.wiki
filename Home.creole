@@ -1,4 +1,4 @@
-# Welcome to the KnowledgeSharingPlatform wiki!
+=== Welcome to the KnowledgeSharingPlatform wiki!
 
 === A conceptual architecture of Knowledge Sharing Platform
 
