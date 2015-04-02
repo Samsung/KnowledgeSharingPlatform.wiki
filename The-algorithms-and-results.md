@@ -6,3 +6,7 @@ The statistics of Freebase and Wikidata are described in the following:
 |----------	|------------	|-------------------------	|
 | Freebase 	| 2015-02-10 	|      4,446,380 entities 	|
 | Wikidata 	| 2015-02-07 	|     15,403,618 entities 	|
+
+|	          | Mapping Pairs	| Freebase Entities	        | WikiData Entities    |
+|----------	  |------------	        |-------------------------	|---------------       |   
+| Max Confidence  |4,395,258	        | 4,393,026	                | 4,395,171            | 
