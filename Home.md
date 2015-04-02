@@ -12,4 +12,4 @@ The following link illustrates the architecture of our platform:
 ## Entity consolidation between Freebase and Wikidata
 * [[A short introduction of Freebase and Wikidata]]
 * [[A basic concept of entity consolidation]]
-* [[The approach and algorithms]]
+* [[The algorithms and results]]
